@@ -13,7 +13,7 @@ layout: jonbarron
           <td style="padding:2.5%;width:63%;vertical-align:middle">
             <p class="name" style="text-align:center;">Jaeik Kim</p>
             <p>
-              I'm an M.S. student at <a href="https://aidas.snu.ac.kr/">AIDAS Lab</a>, Seoul National University, advised by <a href="https://sites.google.com/view/jaeyoungdo">Jaeyoung Do</a>.
+              I'm a Ph.D. student at <a href="https://aidas.snu.ac.kr/">AIDAS Lab</a>, Seoul National University, advised by <a href="https://sites.google.com/view/jaeyoungdo">Jaeyoung Do</a>.
             </p>
             <p>
               I study how multimodal foundation models can acquire, combine, and adapt capabilities across perception, generation, and action.
