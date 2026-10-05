@@ -109,13 +109,15 @@ layout: jonbarron
             <div style="width:120px;height:120px;display:flex;align-items:center;justify-content:center;background:#fff;"><img src="/assets/images/papers/sam3-predict-nothing.png" alt="Comparison of SAM 3 and Predict Nothing on video object segmentation" style="max-width:120px;max-height:120px;width:auto;height:auto;display:block;border-radius:4px;"></div>
           </td>
           <td style="padding:16px;width:75%;vertical-align:top;border-top:1px solid #ebebeb">
-            <span class="papertitle">When Predicting Nothing Beats SAM 3: Revisiting Evaluation in Video Object Segmentation</span>
+            <a href="https://arxiv.org/abs/2610.02946">
+              <span class="papertitle">When Predicting Nothing Beats SAM 3: Revisiting Evaluation in Video Object Segmentation</span>
+            </a>
             <br>
             Jihwan Hong, Woohyeon Park, <strong>Jaeik Kim</strong>, and Jaeyoung Do<sup>&dagger;</sup>
             <br>
             <em>The 40th Annual Conference on Neural Information Processing Systems (NeurIPS)</em>, 2026
             <br>
-            paper (coming soon)
+            <a href="https://arxiv.org/abs/2610.02946">paper</a>
           </td>
         </tr>
 
