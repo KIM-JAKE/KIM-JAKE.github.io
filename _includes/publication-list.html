@@ -1,5 +1,6 @@
       <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
 
+        {% capture omni_storybench %}
         <!-- Omni-StoryBench -->
         <tr>
           <td style="padding:16px 8px;width:20%;vertical-align:top;border-top:1px solid #ebebeb">
@@ -17,6 +18,8 @@
             <a href="https://arxiv.org/abs/2609.37317">paper</a>
           </td>
         </tr>
+        {% endcapture %}
+        {% unless include.selected %}{{ omni_storybench }}{% endunless %}
 
         <!-- Dynin-Omni -->
         <tr>
@@ -39,6 +42,7 @@
             <a href="https://huggingface.co/spaces/AIDAS-Lab/Dynin-Omni">demo</a>
           </td>
         </tr>
+        {% if include.selected %}{{ omni_storybench }}{% endif %}
 
         <!-- Neurocomputing: Dual Path Semantic Segmentation -->
         <tr>
