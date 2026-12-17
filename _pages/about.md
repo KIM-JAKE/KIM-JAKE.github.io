@@ -43,6 +43,7 @@ layout: jonbarron
           <td style="padding:16px;width:100%;vertical-align:middle">
             <h2>News</h2>
             <ul>
+              <li>[2026/12] Two papers have been accepted to <strong>ICLR 2027</strong>.</li>
               <li>[2026/09] One paper has been accepted to <strong>Neurocomputing</strong>.</li>
               <li>[2026/09] Two papers have been accepted to <strong>NeurIPS 2026</strong>.</li>
               <li>[2026/06] One paper has been accepted to <strong>ECCV 2026</strong>.</li>
@@ -79,7 +80,7 @@ layout: jonbarron
             <br>
             Sieun Hyeon, Yejoon Lee, Mintaek Lim, Woojin Kim, <strong>Jaeik Kim</strong>, and Jaeyoung Do<sup>&dagger;</sup>
             <br>
-            <em>arXiv preprint</em>, 2026
+            <em>The 15th International Conference on Learning Representations (ICLR)</em>, 2027
             <br>
             <a href="https://arxiv.org/abs/2609.37317">paper</a>
           </td>
@@ -174,7 +175,7 @@ layout: jonbarron
             <br>
             <strong>Jaeik Kim</strong><sup>*</sup>, Woojin Kim, Jihwan Hong, Yejoon Lee, Sieun Hyeon, Mintaek Lim, Yunseok Han, Dogeun Kim, Hoeun Lee, Hyunggeun Kim, Jaeyoung Do<sup>&dagger;</sup>
             <br>
-            <em>arXiv preprint</em>, 2026
+            <em>The 15th International Conference on Learning Representations (ICLR)</em>, 2027
             <br>
             <a href="https://dynin.ai/omni/">project page</a> /
             <a href="https://arxiv.org/abs/2604.00007">paper</a> /
