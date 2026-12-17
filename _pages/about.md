@@ -22,9 +22,6 @@ layout: jonbarron
               <strong>Current directions:</strong> Unified multimodal models &middot; Model adaptation and composition &middot; Vision-language-action
             </p>
             <p style="text-align:center">
-              <a href="/publications/">Publications</a>
-            </p>
-            <p style="text-align:center">
               <a href="mailto:jake630@snu.ac.kr">Email</a> &nbsp;/&nbsp;
               <a href="https://scholar.google.com/citations?user=fwpoQpQAAAAJ&hl=ko">Google Scholar</a> &nbsp;/&nbsp;
               <a href="https://github.com/KIM-JAKE">GitHub</a> &nbsp;/&nbsp;
