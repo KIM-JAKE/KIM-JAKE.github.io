@@ -86,6 +86,28 @@ layout: jonbarron
           </td>
         </tr>
 
+        <!-- Dynin-Omni -->
+        <tr>
+          <td style="padding:16px 8px;width:20%;vertical-align:top;border-top:1px solid #ebebeb">
+            <div style="width:120px;height:120px;display:flex;align-items:center;justify-content:center;background:#fff;"><img src="/assets/images/papers/dynin-omni.png" style="max-width:120px;max-height:120px;width:auto;height:auto;display:block;border-radius:4px;"></div>
+          </td>
+          <td style="padding:16px;width:75%;vertical-align:top;border-top:1px solid #ebebeb">
+            <a href="https://arxiv.org/abs/2604.00007">
+              <span class="papertitle">Dynin-Omni: Omnimodal Unified Large Diffusion Language Model</span>
+            </a>
+            <br>
+            <strong>Jaeik Kim</strong><sup>*</sup>, Woojin Kim, Jihwan Hong, Yejoon Lee, Sieun Hyeon, Mintaek Lim, Yunseok Han, Dogeun Kim, Hoeun Lee, Hyunggeun Kim, Jaeyoung Do<sup>&dagger;</sup>
+            <br>
+            <em>The 15th International Conference on Learning Representations (ICLR)</em>, 2027
+            <br>
+            <a href="https://dynin.ai/omni/">project page</a> /
+            <a href="https://arxiv.org/abs/2604.00007">paper</a> /
+            <a href="https://github.com/AIDASLab/Dynin-Omni">code</a> /
+            <a href="https://huggingface.co/snu-aidas/Dynin-Omni">model</a> /
+            <a href="https://huggingface.co/spaces/AIDAS-Lab/Dynin-Omni">demo</a>
+          </td>
+        </tr>
+
         <!-- Neurocomputing: Dual Path Semantic Segmentation -->
         <tr>
           <td style="padding:16px 8px;width:20%;vertical-align:top;border-top:1px solid #ebebeb">
@@ -160,28 +182,6 @@ layout: jonbarron
             <a href="https://aidaslab.github.io/SUrgery-and-Merge/">project page</a> /
             <a href="https://arxiv.org/abs/2607.19384">paper</a> /
             <a href="https://github.com/AIDASLab/SUrgery-and-Merge">code</a>
-          </td>
-        </tr>
-
-        <!-- Dynin-Omni -->
-        <tr>
-          <td style="padding:16px 8px;width:20%;vertical-align:top;border-top:1px solid #ebebeb">
-            <div style="width:120px;height:120px;display:flex;align-items:center;justify-content:center;background:#fff;"><img src="/assets/images/papers/dynin-omni.png" style="max-width:120px;max-height:120px;width:auto;height:auto;display:block;border-radius:4px;"></div>
-          </td>
-          <td style="padding:16px;width:75%;vertical-align:top;border-top:1px solid #ebebeb">
-            <a href="https://arxiv.org/abs/2604.00007">
-              <span class="papertitle">Dynin-Omni: Omnimodal Unified Large Diffusion Language Model</span>
-            </a>
-            <br>
-            <strong>Jaeik Kim</strong><sup>*</sup>, Woojin Kim, Jihwan Hong, Yejoon Lee, Sieun Hyeon, Mintaek Lim, Yunseok Han, Dogeun Kim, Hoeun Lee, Hyunggeun Kim, Jaeyoung Do<sup>&dagger;</sup>
-            <br>
-            <em>The 15th International Conference on Learning Representations (ICLR)</em>, 2027
-            <br>
-            <a href="https://dynin.ai/omni/">project page</a> /
-            <a href="https://arxiv.org/abs/2604.00007">paper</a> /
-            <a href="https://github.com/AIDASLab/Dynin-Omni">code</a> /
-            <a href="https://huggingface.co/snu-aidas/Dynin-Omni">model</a> /
-            <a href="https://huggingface.co/spaces/AIDAS-Lab/Dynin-Omni">demo</a>
           </td>
         </tr>
 
